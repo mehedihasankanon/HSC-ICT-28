@@ -33,14 +33,16 @@ option = int(input("Option Number: "))
 a1 = int(input("enter first num: "))
 a2 = int(input("enter second num: "))
 
+print("your ans is: ",end='')
+
 if option == 1:
     # we selected option 1!
     
-    print(f"your ans is: {a1 + a2}")
+    print(f"{a1 + a2}")
 else:
     # we selected option 2 -> sub
     
-    print(f"your ans is: {a1 - a2}")
+    print(f"{a1 - a2}")
     
 """
     bucket list:
