@@ -30,23 +30,21 @@ option = int(input("Option Number: "))
 
 # the solution: if-else statement!
 
+a1 = int(input("enter first num: "))
+a2 = int(input("enter second num: "))
 
 if option == 1:
     # we selected option 1!
-    a1 = int(input("enter first num: "))
-    a2 = int(input("enter second num: "))
     
-    print(a1 + a2)
+    print(f"your ans is: {a1 + a2}")
 else:
     # we selected option 2 -> sub
-    a1 = int(input("enter first num: "))
-    a2 = int(input("enter second num: "))
     
-    print(a1 - a2)
+    print(f"your ans is: {a1 - a2}")
     
 """
     bucket list:
         1. if-else statement execution sequence
-        2. multiple same commands repeated -> solved
+        2. multiple same commands repeated -> solved -> "refactoring" 
         3. print -> your ans is "...."
 """
